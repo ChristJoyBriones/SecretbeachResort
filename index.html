@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Secret Beach Siquijor</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+/* GLOBAL */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+    background:#f4fbff;
+}
+
+/* NAVBAR (GLASS EFFECT) */
+.navbar{
+    background: rgba(13,110,253,0.7);
+    backdrop-filter: blur(10px);
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+    url(pic0.jpg);
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    font-weight:800;
+}
+
+.hero p{
+    max-width:700px;
+    margin:auto;
+    font-size:1.2rem;
+}
+
+/* SECTION TITLE */
+.section-title{
+    text-align:center;
+    font-weight:800;
+    margin-bottom:40px;
+    color:#0d6efd;
+}
+
+/* GALLERY */
+.gallery-img{
+    height:240px;
+    object-fit:cover;
+    border-radius:15px;
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.gallery-img:hover{
+    transform:scale(1.05);
+}
+
+/* ABOUT CARD */
+.about-card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.about-card:hover{
+    transform:translateY(-10px);
+}
+
+/* FEES */
+.fee-card{
+    border:none;
+    border-radius:15px;
+    text-align:center;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.fee-card:hover{
+    transform:translateY(-8px);
+}
+
+/* LOCATION */
+.location-box{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:60px;
+}
+/* ==========================
+   MOBILE RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 768px){
+
+    /* HERO */
+    .hero{
+        height: 80vh;
+        padding: 20px;
+    }
+
+    .hero h1{
+        font-size: 2.3rem;
+    }
+
+    .hero p{
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    .hero .btn{
+        width: 100%;
+        max-width: 250px;
+    }
+
+    /* TITLES */
+    .section-title{
+        font-size: 1.8rem;
+    }
+
+    /* GALLERY */
+    .gallery-img{
+        width: 100%;
+        height: 220px;
+    }
+
+    /* ABOUT */
+    .about-card{
+        padding: 25px;
+    }
+
+    .about-card p{
+        font-size: .95rem;
+        line-height: 1.8;
+        text-align: justify;
+    }
+
+    /* FEES */
+    .fee-card{
+        margin-bottom: 15px;
+    }
+
+    .fee-card h2{
+        font-size: 1.8rem;
+    }
+
+    /* LOCATION */
+    .location-box{
+        padding: 20px;
+    }
+
+    .location-box iframe{
+        height: 250px;
+    }
+
+    /* FOOTER */
+    footer{
+        padding: 20px 10px;
+    }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand fw-bold">🏝 Secret Beach</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#location">Location</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+<div>
+<h1>Secret Beach Siquijor</h1>
+<p>
+A hidden paradise in the Philippines with crystal-clear waters,
+white sands, and peaceful nature escape.
+</p>
+<a href="#gallery" class="btn btn-primary btn-lg mt-3">Explore Now</a>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="py-5">
+<div class="container">
+
+<h2 class="section-title">Gallery</h2>
+
+<div class="row g-3">
+
+<!-- 6 IMAGES -->
+<div class="col-md-4">
+<img src="pic1.jpg" class="gallery-img" data-bs-toggle="modal" data-bs-target="#img1">
+</div>
+
+<div class="col-md-4">
+<img src="3b.jpg" class="gallery-img" data-bs-toggle="modal" data-bs-target="#img2">
+</div>
+
+<div class="col-md-4">
+<img src="pic5.jpg" class="gallery-img" data-bs-toggle="modal" data-bs-target="#img3">
+</div>
+
+<div class="col-md-4">
+<img src="pic7.jpg" class="gallery-img" data-bs-toggle="modal" data-bs-target="#img4">
+</div>
+
+<div class="col-md-4">
+<img src="pic8.jpg" class="gallery-img" data-bs-toggle="modal" data-bs-target="#img5">
+</div>
+
+<div class="col-md-4">
+<img src="pic2.jpg" class="gallery-img" data-bs-toggle="modal" data-bs-target="#img6">
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- MODALS (6 IMAGES) -->
+<div class="modal fade" id="img1"><div class="modal-dialog modal-dialog-centered"><img class="w-100" src="pic1.jpg"></div></div>
+<div class="modal fade" id="img2"><div class="modal-dialog modal-dialog-centered"><img class="w-100" src="3b.jpg"></div></div>
+<div class="modal fade" id="img3"><div class="modal-dialog modal-dialog-centered"><img class="w-100" src="pic5.jpg"></div></div>
+<div class="modal fade" id="img4"><div class="modal-dialog modal-dialog-centered"><img class="w-100" src="pic7.jpg"></div></div>
+<div class="modal fade" id="img5"><div class="modal-dialog modal-dialog-centered"><img class="w-100" src="pic8.jpg"></div></div>
+<div class="modal fade" id="img6"><div class="modal-dialog modal-dialog-centered"><img class="w-100" src="pic2.jpg"></div></div>
+
+<!-- ABOUT -->
+<section id="about" class="py-5 bg-light">
+<div class="container">
+
+<h2 class="section-title">About Secret Beach</h2>
+
+<div class="about-card">
+
+<p>
+Secret Beach in Siquijor, Philippines is a hidden paradise known for its
+turquoise waters, natural rock formations, and peaceful environment.
+It is a perfect destination for swimming, relaxation, and photography.
+Tourists visit to experience untouched nature away from crowded places.
+</p>
+
+</div>
+
+<div class="row mt-4 g-3">
+
+<div class="col-md-4">
+<div class="fee-card bg-primary text-white">
+<h4>Entrance</h4>
+<h2>₱100</h2>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="fee-card bg-success text-white">
+<h4>Parking</h4>
+<h2>₱20</h2>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="fee-card bg-warning">
+<h4>Cottage</h4>
+<h2>₱150</h2>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- LOCATION -->
+<section id="location" class="py-5">
+<div class="container">
+
+<h2 class="section-title">Location</h2>
+
+<div class="location-box text-center">
+
+<h5>📍 Maria, Siquijor, Philippines</h5>
+
+<p>
+Secret Beach is located in a quiet coastal area of Siquijor Island,
+surrounded by nature and clear blue waters.
+</p>
+
+<iframe
+src="https://www.google.com/maps?q=siquijor&output=embed"
+width="100%" height="300" style="border:0; border-radius:15px;">
+</iframe>
+
+</div>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<h5>Secret Beach Siquijor</h5>
+<p>Hidden Paradise of the Philippines</p>
+<p>© 2026 All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
